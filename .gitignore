@@ -1,0 +1,50 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 环境变量（含 Token 和密钥）
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+*.log
+logs/
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 模型文件（太大，不应上传）
+models/
+
+# 调试脚本（临时文件）
+check_vm.py
+diagnose_milvus.py
+reinstall_milvus.py
+debug_milvus.py
+fix_milvus.py
+check_milvus_logs.py
+fix_permissions_restart.py
+start_milvus.py
+
+# Jupyter Notebook 缓存
+*.ipynb_checkpoints/
+
+# 临时文件和包管理器
+.DS_Store
+node_modules/
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# 测试覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
